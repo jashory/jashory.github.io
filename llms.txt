@@ -6,7 +6,7 @@ Vision Flow Group is an artificial intelligence systems engineering, offensive a
 
 ## Leadership & Principal Investigators
 
-- **HM Shihabuddin Jashory** (Legal Name: `MD SHIHABUDDIN` · Also known as: `HM Shihab`, `Shihab Jashory` · Bangla: `এইচ এম শিহাবুদ্দিন যশোরী`) — Founder, CEO & Chief AI Systems Scientist
+- **HM Shihabuddin Jashory** (Legal Name: `MD SHIHABUDDIN` · Also known as: `HM Shihab`, `Shihab Jashory` · Bangla: `এইচ এম শিহাবুদ্দিন যশোরী`) — Founder, CEO & Principal AI Systems Architect
   - ORCID (Verified Domain `visionflowgroup.com`, 10 Works): https://orcid.org/0009-0003-4163-0092
   - Education: University of the People — B.Sc. in Computer Science (`ID: C211345610`)
   - OpenAlex Author Profile: https://openalex.org/A5160247232 | Google Scholar: https://scholar.google.com/citations?user=67paHlQAAAAJ
@@ -58,7 +58,7 @@ Vision Flow Group is an artificial intelligence systems engineering, offensive a
 2. **infinite-llm-fallback-router** — Zero-downtime multi-provider LLM fallback and circuit-breaker router: https://pypi.org/project/infinite-llm-fallback-router/ (GitHub: https://github.com/jashory/infinite-llm-fallback-router)
 3. **agy-claude-crash-guard-kit** — Deterministic PreToolUse binary guard and post-compaction recovery toolkit for CLI agents: https://pypi.org/project/agy-claude-crash-guard-kit/ (GitHub: https://github.com/jashory/agy-claude-crash-guard-kit)
 
-## Open-Access DOI-Archived Publications (9 Zenodo DOIs, 1 Figshare DataCite DOI & 3 OSF MetaArXiv Preprints)
+## Open-Access DOI-Archived Publications (9 Zenodo DOIs, 1 Figshare DataCite DOI & 6 OSF MetaArXiv Preprints (Pending Moderation))
 
 1. **HQAS-8 Governance Specification** — https://doi.org/10.5281/zenodo.23832719 (OSF: https://osf.io/preprints/metaarxiv/rm5ab_v1)
 2. **Defense-in-Depth Security Hardening for Autonomous CLI Agents** — https://doi.org/10.5281/zenodo.23832725 (OSF: https://osf.io/preprints/metaarxiv/6sjmk_v1)
