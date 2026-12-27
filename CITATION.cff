@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use or reference HQAS-8, AMCG-3, or Vision Flow Research Lab benchmarks, please cite using this metadata (Principal Scientist: HM Shihabuddin Jashory; Co-Lead Researcher for AI Evaluation & RLHF: MD Rafiul Islam Shubho)."
+message: "If you use or reference HQAS-8, AMCG-3, or Vision Flow Research Lab benchmarks, please cite using this metadata (Principal AI Systems Architect: HM Shihabuddin Jashory; Co-Lead Researcher for AI Evaluation & RLHF: MD Rafiul Islam Shubho)."
 title: "Dual-Axis 8-Layer Autonomous Agentic Governance (HQAS-8), AMCG-3 Anti-Compaction & Bilingual RLHF/S2S Benchmark Archive"
 version: 2.2.0
 date-released: 2026-11-15
@@ -27,7 +27,7 @@ description: "AMCG-3 Zero-Bloat Anti-Compaction Digest & 3-Gear Multimodal Verif
 value: "10.5281/zenodo.24231337"
 description: "VF-RLHF-S2S-2026-007 Deterministic Bilingual (bn_BD / en_US) RLHF Preference Calibration & S2S Prosody Governance"
 keywords:
-- "Scientist"
+- "AI Systems Architecture"
 - "Researcher"
 - "Autonomous AI Agents"
 - "Multi-Agent Systems"
